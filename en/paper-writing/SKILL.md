@@ -1,0 +1,131 @@
+---
+name: paper-writing
+description: "Draft, revise, translate, polish and format research papers, reviews and theses in Chinese or English. Handle natural prose, defensive writing, reviewer replies and figures using existing evidence. Use sci-experiments to design or run new experiments."
+---
+
+# Academic writing and revision
+
+Write for peers and reviewers at the target journal. Use available evidence to explain the problem, the methodological contribution and where it applies. Retain the author's terminology and accurate wording. Follow the requested scope and applicable submission requirements. Perform only steps relevant to the deliverable.
+
+## Companion skills and triggers
+
+Find skills by name in the current environment or read the corresponding `SKILL.md` in sibling directories of a local bundle. Load only applicable branches. Resolve scripts and baselines relative to each skill.
+
+| Task | Skill and purpose |
+| --- | --- |
+| Draft, revise or assess an argument | Read `anti-defensive-writing` first and check again before delivery. For English, optionally consult `anti-defensive-writing-en`. |
+| Polish Chinese | Use `humanizer-zh` followed by `lieflat-less-ai-tone`. |
+| Polish English | Use `humanizer` followed by `humanize`. Select `research-paper` for research articles. |
+| Plot cases or statistics | Prefer `sci-figure` for data and `ssci-plots` for statistical displays. |
+| Overview or opening figure | Use PaperDraw (`paperdraw`) for alternative compositions, author selection and refinement. For module relationships or native editing use the next row. |
+| Architectures, algorithms and interaction | Use `paper-method-diagram` for model structures, training and inference, agent cooperation, engineering workflows and local mechanisms. Produce editable PPTX directly. |
+| Redraw a figure | Edit an existing source directly. Use `img2pptx` to reconstruct an editable PPTX faithfully when only a raster remains. Use the host's `imagegen` only when a separate illustrative bitmap is actually needed. |
+| Design or run experiments as well | Hand experimental work to `sci-experiments`. Write from already verified results without repeating runs. |
+
+If a dependency is missing, follow the local rules and references for checks that remain possible. Disclose steps that could not run. Skip language editing for formatting alone. Preserve original evidence, scientific qualifications and scope.
+
+## Determine the deliverable
+
+| Request | Completion condition |
+| --- | --- |
+| Assess submission readiness, evidence or possible changes | Explain the judgment, basis and consequential gaps. Leave the manuscript unchanged for review only. |
+| Edit one sentence, paragraph or chapter | Preserve scale, wording and format outside necessary edits. Return just replacement text when requested. |
+| Format or redraw only | Preserve content and data. Skip language editing. Check rendered pages or exported figures. |
+| Draft, translate, polish the full paper or revise | Finish the target text and check affected sections, displays, references and replies. |
+| Add experiments and revise | Verify actual outputs from `sci-experiments` before changing claims, figures, tables or replies. |
+
+Describe the setup actually run. Recheck arithmetic, citations and interpretation from existing results. New controls, splits, training, simulations or statistical inference belong to `sci-experiments`. A writing request alone does not authorize new runs.
+
+## Check the manuscript and its evidence
+
+1. Identify the specified latest manuscript, manual edits and current figures. Before modifying a file, back up the complete original in `历史版本`. Verify the versions of templates, old drafts and generators to protect manual edits.
+2. Check data, figures, templates, reviewer comments and references as needed. Confirm objects, methods, conditions, numbers, terminology and structure. Preserve specified facts and scope. Resolve conflicts from primary records. Flag unverifiable values, citations, mechanisms or author positions for confirmation. Never invent them.
+3. Identify what readers know and what they need to learn. Skip textbook openings. Connect the problem, gap, innovation and verified insight in one sentence. Map each question in the introduction to methods, controls, displays and conclusions. Keep that checklist in working notes.
+4. Write and verify directly when information suffices. Narrow claims with limited support, identify missing evidence and the conclusions affected, and continue independent work. Clarify only essential missing facts or a proposed change to the central claim. Get agreement before substituting a deliverable.
+
+For interdisciplinary work read [Energy and AI manuscripts](references/energy-ai-manuscript.md). Identify the engineering task, the step the method changes and the independent validation scope. Support algorithmic advances and engineering benefits separately.
+
+## Lead with the strongest supported contribution
+
+Read `anti-defensive-writing` before writing and check again at final review. For deeper review or an unavailable external skill, use the [local guide](references/anti-defensive-writing.md).
+
+- Organize around the strongest defensible finding. State a testable claim early in the abstract and introduction. Show which evidence supports a mechanism, capability, perspective or practical value. Omit trial chronology unless the process is itself under study.
+- Remove defenses against hypothetical criticism, self-evaluation, ritual concessions and unsupported judgments such as “unfortunately” or “limited effectiveness.” Place material limits on interpretation, reproduction and use in methods, discussion or limitations. Keep conditions essential to the finding in the abstract and conclusion without repetitive self-criticism.
+- Preserve original results, prespecified primary metrics, counterexamples and unfavorable evidence. Explain trade-offs when performance varies. Never switch comparisons post hoc, conceal negative findings, inflate novelty or claim superiority without evidence.
+
+## Edit for natural academic prose
+
+Work separately by language. First use `humanizer-zh` in Chinese or `humanizer` in English to remove empty openings, mechanical contrasts, stock phrases and formulaic endings. Then refine Chinese with `lieflat-less-ai-tone` and English with `humanize` using `research-paper` for papers. Align facts across languages.
+
+Consult [Diagnostics and revision](references/style-audit-routing.md) for scripts, reference distributions, repeat checks and reporting. For deeper rewriting and broken arguments, see [Natural academic prose](references/de-ai-writing.md).
+
+1. Read the draft and retain the original with location mappings. After the first pass, diagnose long Chinese drafts, chapters and manuscripts quantitatively with `lieflat-less-ai-tone`. For English papers, theses and similar long texts, use the `research-paper` profile of `humanize` by section. Choose a suitable profile or genuine author samples for other genres.
+2. Review short passages, abstracts, letters, local edits and unmatched genres qualitatively. Distinguish real problems from terminology and necessary qualifications in context. Keep accurate, fluent sentences. Combine local repairs into one revision. Avoid successive whole-paper rewrites by independent tools.
+3. Establish the numerical baseline on the untouched original. Retest the final text on identical language, sections and scope. Recheck numbers, citations, equations, negation, causality, qualifiers and structure. Treat flags as clues, retain justified matches and stop once the issues are resolved. Honor diagnosis-only and review-first requests. Disclose missing tools.
+
+### Review paragraphs in context
+
+- Open chapters with the preceding question. Explain why a step is needed before its action and effect. Let the result lead to the next step. Use established terms and expand uncommon abbreviations on first use. Merge incomplete fragments only when restructuring is allowed and the argument has a genuine break. Keep paper prose distinct from operating instructions, progress reports and replies.
+- In English research papers, favor passive descriptions of methods, contributions and findings where appropriate. Avoid empty “We” openings. Keep active voice where agency, credit or mechanism matters, or when requested. Use concrete subjects, clear verbs, natural Chinese syntax and consistent English spelling.
+- Each paragraph should supply a claim, measurement, mechanism, observation, boundary or necessary context. Replace interchangeable filler with manuscript-specific evidence, or remove it.
+- Cite identifiable sources for statements about consensus, or identify the analysis as the authors’ own. Replace decorative metaphors and unsupported terms such as “pivotal” or “transformative” with verifiable changes and mechanisms.
+- Check causal, conditional and contrasting connections. Supply a real premise or remove an invalid inference. Reduce empty contrasts, fixed triplets, automatic sequencing, repeated transitions and slogans.
+- Use punctuation sparingly and simplify deeply nested sentences. Reserve `≠`, `≈` and terms such as loop, chain and coupling for exact technical meanings. Calibrate hedging to evidence.
+- Lead with the claim. Read paragraphs without headings to test continuity. Preserve technical details, conditions and distinctive judgments. Avoid compressing an argument into fragments or lists. End when complete. Vary rhythms where sameness impedes reading, retain useful comparisons and lists, and protect terminology and mathematical precision.
+
+## Work by manuscript type
+
+Read the [full manuscript workflow](references/manuscript-polishing-workflow.md) for substantial revisions, chapter restructuring, formatting and final checks. See section 2 for individual chapters and section 5 for reviews, theses and replies.
+
+### Research articles
+
+- **Title** Identify the distinctive method and contribution concisely in the journal's style.
+- **Abstract** Follow seven steps in order. Cover background, a specific problem with existing methods, the proposed method, its core operation, experimental results, main conclusion and engineering or scientific significance. When shortening, retain the method name, representative result, interpretation and final implication.
+- **Introduction** Follow the same logic in four parts. Establish importance, synthesize current practice and progress, identify the unresolved problem, then introduce the method and list **three principal contributions**. Explain the novelty and problem solved in one or two sentences each. Group related methods and shared limitations. Expand prior work and gaps into natural paragraphs when there is no separate Related Work section.
+- **Methods** Begin with a method overview and framework diagram. Follow module order, inputs, outputs and data flow. Explain design choices, structure and transformations. Keep general definitions, assumptions, constraints, intrinsic constants and necessary conditions here. Move dataset, instance counts, chosen values and comparison models to setup.
+- **Experiments and cases** Cover data, metrics, procedure and settings first. Then analyze mechanisms behind important differences, conditions and implications for the questions raised. Put complete numbers in tables and judgments in prose. Use official names or defined abbreviations across text and displays. Remove internal IDs, batch names and production notes while retaining reproducibility details.
+- **Conclusion** Open with the question, method and objective achieved. Present findings, scientific insight and practical decisions under their relevant conditions. Avoid inventories of numbers, repeated procedures and generalization from a single configuration. End with material limits and a testable next direction. Keep points already discussed brief.
+
+### Full revision for submission
+
+- Retain all substantive content and avoid unrequested cases. Improve language, paragraph logic, heading levels and placement. Recheck meaning and attribution after language and non-defensive writing review.
+- Match the journal or template for headings, body, figures, tables and equations. Merge excessive second-level headings or demote them to third-level headings or `(1) (2)`. Use MathType in Word with right-aligned equation numbers. Keep captions clear and concise.
+- Check authors, year, journal, volume, issue and pages for every reference. Reconcile citation numbering and order, missing entries and misplaced references.
+
+### Other writing tasks
+
+- **Reviews** Organize by question or mechanism. Separate demonstrated facts from possible transfer. Explain different objects and validation conditions. Avoid ranking isolated numbers from incompatible studies.
+- **Theses** Start each chapter with the preceding unresolved issue and current task. End with findings and their use in the next chapter. Separate theory, design and analysis. Verify cross-chapter models, data and assumptions.
+- **Deep editing** Identify real problems and make the smallest sufficient repair. Reorganize only with authorization and a genuine break. Avoid gratuitous synonym changes, informal contractions, slang and direct second person in formal prose. Flag gaps requiring author input.
+- **Reviewer replies** Address each original comment, thank briefly, and give actual edits, locations and evidence. Support disagreement with facts and reasoning. Never claim unperformed experiments.
+- **Translation** Preserve terms, variables, logical scope, citation numbers and units. Verify official institutional names. Use idiomatic academic English.
+- **Defensive-writing review** Give the original sentence, issue and usable replacement. Distinguish removable defenses from essential scientific qualifications. Report a clean review honestly.
+
+## Figures and archiving
+
+Read the [figure guidelines](references/figure-plotting-guidelines.md) when planning, drawing or checking figures.
+
+- Use actual project results with `sci-figure` or statistical `ssci-plots`. Save to `paper/Figures` or numbered subdirectories by default.
+- Choose one main workflow per diagram from author instructions, current sources, question, need for alternative designs and editing format. Figure number and section do not dictate the tool. A paper can use `paperdraw` for an overview and `paper-method-diagram` for the mechanism. Skip raster reconstruction when native editable sources exist.
+- Draw method and measured-data panels separately, then assemble them. Check inputs, outputs, arrows, legends and provenance. Retain matched sources, vectors, high-resolution PNG and editable PPTX for method figures.
+- Reuse a specified palette throughout. Otherwise use a consistent, journal-appropriate, color-vision-friendly palette.
+
+Apply seven standards to data figures.
+
+1. Match chart type to data. Prefer wide layouts for long series, error growth or accuracy decay, forecast comparisons and probability intervals.
+2. Draw all four spines at 1 pt and turn ticks inward on axes.
+3. Center the data within appropriate limits and avoid excessive blank space.
+4. Put a clear legend at the top inside or above the frame, with no overlaps.
+5. Avoid sparse scatter plots, three-point lines and empty layouts. Combine information or use a table.
+6. Arrange panels symmetrically with balanced proportions, consistent type and frames.
+7. Deliver high-resolution PNG and vector SVG together. Include editable PPTX for method diagrams and figures requiring fine adjustment. Archive by number.
+
+## Verify and deliver
+
+- Check backups and substantive completeness. Align contributions in the abstract, introduction, results and conclusions. Verify each citation against the adjacent claim and each key number against the same sample and aggregation rule.
+- Verify reading improvement and preserved science. Check for filler, logical gaps, unsupported judgments, defensive language and empty endings. Reconcile keywords, abbreviations, bilingual terms, units, headings, equation and display numbers, captions and reference order.
+- Reopen Word or PDF deliverables and inspect rendered pages, equations, number alignment, displays and cross-references. Verify exports. Match each response to an actual change in the final manuscript.
+
+Deliver self-contained, paste-ready or submission-ready text without conversational shorthand or process notes. For combined delivery, separate backups, final files and numbered figures within one directory. Add suggestions or diagnostic reports only when requested. Identify material gaps outside the manuscript.
+
+[Sources and licenses](references/sources.md)

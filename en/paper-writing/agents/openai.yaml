@@ -1,0 +1,11 @@
+interface:
+  display_name: "Academic Paper Writing and Revision"
+  short_description: "Write, revise and illustrate papers from existing evidence"
+  default_prompt: "Use $paper-writing to revise the requested parts of my manuscript, preserving my meaning and checking each claim against the evidence."
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true
