@@ -1,6 +1,6 @@
 ---
 name: paper-writing
-description: "Draft, revise, translate, polish and format research papers, reviews and theses in Chinese or English. Handle natural prose, defensive writing, reviewer replies and figures using existing evidence. Use sci-experiments to design or run new experiments."
+description: "Draft, revise, translate, polish and format research papers, reviews and theses in Chinese or English. Handle natural prose, defensive writing, reviewer replies and figures using existing evidence."
 ---
 
 # Academic writing and revision
