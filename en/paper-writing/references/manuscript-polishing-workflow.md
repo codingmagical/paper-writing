@@ -2,7 +2,19 @@
 
 Use this workflow for complete Chinese or English papers, including new drafts and major revisions for SCI submission, for example to a Q2 or higher journal.
 
-## 1. Before modifying the manuscript
+## 1. Drafting in sections and protecting the original
+
+### Keep a verifiable draft when writing from experimental results
+
+1. **Before writing**, map the requested manuscript and venue template to the final sections in reading order, including a separate Related Work section when required. Use existing notes or result indices to locate each question, supporting record or paper, figure, table and equation. Check data and comparison conditions before deciding what can be claimed.
+2. **For each section**, follow the drafting order in the skill entry point and consult the matching guidance in part 2. Draft setup and results in separate passes even when they share a chapter. Write the prose, then check its key numbers, terminology, method steps and citations against the sources. Inspect the actual displays and equations as well as their numbers.
+3. **After each section**, for file tasks write the section to the same working manuscript. Read it back and check continuity with existing sections. Briefly record its location, evidence checked, open items and next section outside the paper. For chat-only requests perform the same checks within the task without creating files or sending each draft separately.
+4. **On resumption or after data change**, reopen the current manuscript and corresponding evidence. Continue from the first unfinished or invalidated point. Preserve verified passages and the author's edits. A change in comparator, denominator or scope of evidence calls for rechecking affected values, displays, abstract and conclusions wherever they recur.
+5. **After assembly**, check that every required section contains substantive prose. Trace each contribution to its comparisons and results and each key number to its source. Apply parts 3 and 4 to language, formatting and delivery. Keep review notes and outstanding items outside the paper and report the effects of any remaining gaps.
+
+For example, if the source table shows lower mean error but higher peak error, discuss both in Results. If the abstract or conclusion still claims that all error metrics improved, narrow the statement and check it against the same table again.
+
+### Existing manuscripts and templates
 
 For successive edits, update the latest file in place after saving the previous version in `历史版本`. Respect read-only requests, specified delivery paths and text-only tasks. Prefer Microsoft Office for Office documents. Check template comments, styles, inline objects, headers and footers. Report template-driven changes outside the authorized scope separately.
 
@@ -53,7 +65,7 @@ Test generality by imagining a different case. Define the role, selection rule a
 
 Before an equation, state the quantity and why it is needed. Define new symbols, indices, dimensions and necessary ranges nearby without repeating unchanged definitions. Use an unindented “where” in English and “式中” in Chinese. Explain the next use of the result. Reconcile equations, nomenclature, diagrams and text.
 
-Redraw the framework and flow diagrams in scope. Follow the [figure guide](figure-plotting-guidelines.md) individually. Use `paperdraw` for concept alternatives, `paper-method-diagram` for technical structure and native editing, and `img2pptx` for raster reconstruction. Save the chosen source, vector and high-resolution PNG. Check editable PPTX and archive by number in a dedicated subfolder.
+Redraw the framework and flow diagrams in scope. Follow the [figure guide](figure-plotting-guidelines.md). Use `paperdraw` for all method overviews, technical frameworks and flow diagrams. Use `img2pptx` only to reconstruct editable objects from the selected raster if an editable master is unavailable. Save the chosen source, vector and high-resolution PNG. Check editable PPTX and archive by number in a dedicated subfolder.
 
 ### Cases and experiments
 

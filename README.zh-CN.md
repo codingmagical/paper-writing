@@ -29,10 +29,11 @@ $skill-installer 请从 https://github.com/codingmagical/paper-writing/tree/main
 
 | 任务 | 推荐提供 | 交付重点 |
 | --- | --- | --- |
+| 根据实验结果起草全文 | 实际运行配置、原始结果、图表、文献与投稿要求 | 逐节写作并核对来源，最后按期刊顺序合稿，交付完整论文 |
 | 改写方法章节 | 最新手改稿、公式、方法总图 | 模块输入输出与机理一致，数据量和本次参数留在算例 |
 | 全稿润色 | 目标期刊模板、稿件、图源和文献 | 保护作者修改，核对正文、公式、图表、引用和最终版面 |
 | 回复审稿人 | 原始意见、修订稿、已有对照证据 | 逐条给出修改位置与证据，区分已完成工作和计划 |
-| 重绘一张图 | 图要回答的问题、数据或可编辑源稿 | 按用途选择绘图工具，核对实际成稿尺寸与可编辑性 |
+| 重绘一张图 | 图要回答的问题、数据或可编辑源稿 | 方法图用 `paperdraw`，数据图按类型绘制，核对成稿尺寸与可编辑性 |
 
 ## 按需使用配套技能
 
@@ -41,8 +42,7 @@ $skill-installer 请从 https://github.com/codingmagical/paper-writing/tree/main
 | 贡献与证据 | `anti-defensive-writing`，英文可辅以 `anti-defensive-writing-en` |
 | 中文润色 | `humanizer-zh` → `lieflat-less-ai-tone` |
 | 英文润色 | `humanizer` → `humanize`，研究论文用 `research-paper` |
-| 概念总览图多方案选稿 | `paperdraw` |
-| 技术框架与原生可编辑图 | `paper-method-diagram` |
+| 方法总览、技术架构、流程与局部机制图 | `paperdraw` 负责方法图的绘制、精修与校对 |
 | 位图还原与数据图 | `img2pptx` 用于还原，`sci-figure` 或 `ssci-plots` 用于绘制数据图 |
 
 技能按需另装。使用外部绘图服务前先确认材料共享授权。图像生成、Office、MathType 和诊断脚本需要相应的运行环境。缺少工具时说明未完成的检查。语言诊断用于定位表达问题，不能判定作者身份或保证检测分数。

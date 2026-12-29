@@ -7,6 +7,39 @@ description: "Draft, revise, translate, polish and format research papers, revie
 
 Write for peers and reviewers at the target journal. Use available evidence to explain the problem, the methodological contribution and where it applies. Retain the author's terminology and accurate wording. Follow the requested scope and applicable submission requirements. Perform only steps relevant to the deliverable.
 
+## Determine the deliverable
+
+| Request | Completion condition |
+| --- | --- |
+| Assess submission readiness, evidence or possible changes | Explain the judgment, basis and consequential gaps. Leave the manuscript unchanged for review only. |
+| Edit one sentence, paragraph or chapter | Preserve scale, wording and format outside necessary edits. Return just replacement text when requested. |
+| Format or redraw only | Preserve content and data. Skip language editing. Check rendered pages or exported figures. |
+| Write a full research paper from results | Follow the section-by-section workflow below, including when no draft exists. |
+| Other drafting, translation, full editing or revision | Finish the target text and check affected sections, displays, references and replies. |
+| Add experiments and revise | Verify actual outputs from `sci-experiments` before changing claims, figures, tables or replies. |
+
+Describe the setup actually run. Recheck arithmetic, citations and interpretation from existing results. New controls, splits, training, simulations or statistical inference belong to `sci-experiments`. A writing request alone does not authorize new runs.
+
+## Draft a complete research article from experimental results
+
+Even with complete results, **write and verify one section at a time**. Deliver the complete manuscript together. Continue without asking for approval after each section unless the author requested staged review. Keep local edits, review-only work, translation and formatting within their original scope.
+
+1. **Prepare.** Read section 1 of the [full manuscript workflow](references/manuscript-polishing-workflow.md). Check the original and the evidence. Use `anti-defensive-writing` as described below to identify supported contributions. Map the author's or journal's required sections to the questions, methods, controls, raw results, displays and defensible conclusions. Reuse existing records.
+2. **Draft.** Repeat steps 2 and 3 for each part. Use the default drafting order below and the author's or journal's order in the final manuscript. Before each section, revisit its row, the matching subsection of part 2 of the workflow, the relevant evidence and previously defined terms and symbols. Write complete manuscript prose. Split long sections by research question.
+3. **Verify.** For file delivery, save each section to the same working manuscript and read it back. For chat delivery, reread it within this turn. Check the text against the last column, the section guidance and the original sources. Correct omissions and inconsistencies and check the repair. Narrow unsupported claims, track unresolved issues outside the manuscript and continue independent work. Outlines, placeholders and planned figures do not count as finished work.
+
+| Drafting order | What to write | What to check before continuing |
+| --- | --- | --- |
+| 1. Methods | Begin with a method overview and a framework diagram drawn with `paperdraw`. Follow module order, inputs, outputs and data flow. Explain design choices, structure and transformations. | Keep general definitions, assumptions, constraints, intrinsic constants and necessary conditions here. Move dataset, instance counts, chosen values and comparison models to setup. |
+| 2. Experimental setup | Open the experiments section with the data, metrics, procedure and settings. | Check the dataset, instance counts, chosen values and comparison models against the configuration and logs of the actual run. |
+| 3. Results and discussion | In the next subsection, analyze mechanisms behind important differences, conditions and implications for the questions raised. Put complete numbers in tables and judgments in prose. | Check the answers to the research questions against the original records. Use official names or defined abbreviations across text and displays. Remove internal IDs, batch names and production notes while retaining reproducibility details. |
+| 4. Introduction | Develop the argument in four parts. Establish importance, synthesize current practice and progress, identify the unresolved problem, then introduce the method and list **three principal contributions**. Explain the novelty and problem solved in one or two sentences each. | Match each contribution to the methods and results. Group related methods and shared limitations. Expand prior work and gaps into natural paragraphs when there is no separate Related Work section. |
+| 5. Conclusion | Open with the question, method and objective achieved. Present findings, scientific insight and practical decisions under their relevant conditions. End with material limits and a testable next direction. | Avoid inventories of numbers, repeated procedures and generalization from a single configuration. Keep points already discussed brief. |
+| 6. Abstract | Follow seven steps in order. Cover background, a specific problem with existing methods, the proposed method, its core operation, experimental results, main conclusion and engineering or scientific significance. | When shortening, retain the method name, representative result, interpretation and final implication. Check consistency with the introduction. |
+| 7. Title | Identify the distinctive method and contribution. | Check for concision and consistency with the target journal's style. |
+
+**Assemble and review.** Assemble the verified prose directly. Avoid regenerating the article from summaries. Read in publication order and trace each contribution in the introduction through the methods, results and conclusions. Use parts 3 and 4 of the workflow and the language, figure, layout and delivery checks below. Verify the final version.
+
 ## Companion skills and triggers
 
 Find skills by name in the current environment or read the corresponding `SKILL.md` in sibling directories of a local bundle. Load only applicable branches. Resolve scripts and baselines relative to each skill.
@@ -17,28 +50,15 @@ Find skills by name in the current environment or read the corresponding `SKILL.
 | Polish Chinese | Use `humanizer-zh` followed by `lieflat-less-ai-tone`. |
 | Polish English | Use `humanizer` followed by `humanize`. Select `research-paper` for research articles. |
 | Plot cases or statistics | Prefer `sci-figure` for data and `ssci-plots` for statistical displays. |
-| Overview or opening figure | Use PaperDraw (`paperdraw`) for alternative compositions, author selection and refinement. For module relationships or native editing use the next row. |
-| Architectures, algorithms and interaction | Use `paper-method-diagram` for model structures, training and inference, agent cooperation, engineering workflows and local mechanisms. Produce editable PPTX directly. |
-| Redraw a figure | Edit an existing source directly. Use `img2pptx` to reconstruct an editable PPTX faithfully when only a raster remains. Use the host's `imagegen` only when a separate illustrative bitmap is actually needed. |
+| Method diagrams | Use `paperdraw` to design, draw, refine and proofread overviews, model architectures, algorithms, training and inference flows, agent interactions, engineering workflows and detailed mechanisms. |
+| Existing figures and format conversion | Preserve editable sources for local edits. Use `img2pptx` to reconstruct editable PPTX from a raster when needed. Reserve the host's `imagegen` for other illustrative bitmaps outside method diagrams. |
 | Design or run experiments as well | Hand experimental work to `sci-experiments`. Write from already verified results without repeating runs. |
 
 If a dependency is missing, follow the local rules and references for checks that remain possible. Disclose steps that could not run. Skip language editing for formatting alone. Preserve original evidence, scientific qualifications and scope.
 
-## Determine the deliverable
-
-| Request | Completion condition |
-| --- | --- |
-| Assess submission readiness, evidence or possible changes | Explain the judgment, basis and consequential gaps. Leave the manuscript unchanged for review only. |
-| Edit one sentence, paragraph or chapter | Preserve scale, wording and format outside necessary edits. Return just replacement text when requested. |
-| Format or redraw only | Preserve content and data. Skip language editing. Check rendered pages or exported figures. |
-| Draft, translate, polish the full paper or revise | Finish the target text and check affected sections, displays, references and replies. |
-| Add experiments and revise | Verify actual outputs from `sci-experiments` before changing claims, figures, tables or replies. |
-
-Describe the setup actually run. Recheck arithmetic, citations and interpretation from existing results. New controls, splits, training, simulations or statistical inference belong to `sci-experiments`. A writing request alone does not authorize new runs.
-
 ## Check the manuscript and its evidence
 
-1. Identify the specified latest manuscript, manual edits and current figures. Before modifying a file, back up the complete original in `历史版本`. Verify the versions of templates, old drafts and generators to protect manual edits.
+1. For a new draft, locate the protocol as run, configuration, results and figure sources. For an existing manuscript, identify the specified latest version, manual edits and current figures. Before modifying a file, back up the complete original in `历史版本`. Verify the versions of templates, old drafts and generators to protect manual edits.
 2. Check data, figures, templates, reviewer comments and references as needed. Confirm objects, methods, conditions, numbers, terminology and structure. Preserve specified facts and scope. Resolve conflicts from primary records. Flag unverifiable values, citations, mechanisms or author positions for confirmation. Never invent them.
 3. Identify what readers know and what they need to learn. Skip textbook openings. Connect the problem, gap, innovation and verified insight in one sentence. Map each question in the introduction to methods, controls, displays and conclusions. Keep that checklist in working notes.
 4. Write and verify directly when information suffices. Narrow claims with limited support, identify missing evidence and the conclusions affected, and continue independent work. Clarify only essential missing facts or a proposed change to the central claim. Get agreement before substituting a deliverable.
@@ -75,16 +95,7 @@ Consult [Diagnostics and revision](references/style-audit-routing.md) for script
 
 ## Work by manuscript type
 
-Read the [full manuscript workflow](references/manuscript-polishing-workflow.md) for substantial revisions, chapter restructuring, formatting and final checks. See section 2 for individual chapters and section 5 for reviews, theses and replies.
-
-### Research articles
-
-- **Title** Identify the distinctive method and contribution concisely in the journal's style.
-- **Abstract** Follow seven steps in order. Cover background, a specific problem with existing methods, the proposed method, its core operation, experimental results, main conclusion and engineering or scientific significance. When shortening, retain the method name, representative result, interpretation and final implication.
-- **Introduction** Follow the same logic in four parts. Establish importance, synthesize current practice and progress, identify the unresolved problem, then introduce the method and list **three principal contributions**. Explain the novelty and problem solved in one or two sentences each. Group related methods and shared limitations. Expand prior work and gaps into natural paragraphs when there is no separate Related Work section.
-- **Methods** Begin with a method overview and framework diagram. Follow module order, inputs, outputs and data flow. Explain design choices, structure and transformations. Keep general definitions, assumptions, constraints, intrinsic constants and necessary conditions here. Move dataset, instance counts, chosen values and comparison models to setup.
-- **Experiments and cases** Cover data, metrics, procedure and settings first. Then analyze mechanisms behind important differences, conditions and implications for the questions raised. Put complete numbers in tables and judgments in prose. Use official names or defined abbreviations across text and displays. Remove internal IDs, batch names and production notes while retaining reproducibility details.
-- **Conclusion** Open with the question, method and objective achieved. Present findings, scientific insight and practical decisions under their relevant conditions. Avoid inventories of numbers, repeated procedures and generalization from a single configuration. End with material limits and a testable next direction. Keep points already discussed brief.
+Read the [full manuscript workflow](references/manuscript-polishing-workflow.md) for complete drafts, substantial revisions, chapter restructuring, formatting and final checks. For a single section, use its row in the drafting table and the matching subsection of part 2. Keep the work within that section. Use section 5 for reviews, theses and replies.
 
 ### Full revision for submission
 
@@ -106,7 +117,7 @@ Read the [full manuscript workflow](references/manuscript-polishing-workflow.md)
 Read the [figure guidelines](references/figure-plotting-guidelines.md) when planning, drawing or checking figures.
 
 - Use actual project results with `sci-figure` or statistical `ssci-plots`. Save to `paper/Figures` or numbered subdirectories by default.
-- Choose one main workflow per diagram from author instructions, current sources, question, need for alternative designs and editing format. Figure number and section do not dictate the tool. A paper can use `paperdraw` for an overview and `paper-method-diagram` for the mechanism. Skip raster reconstruction when native editable sources exist.
+- **Method diagrams** Choose the composition to suit the question. Check runtime and sharing authorization before drawing with `paperdraw` from current sources. Retain the selected source and vector PDF. Verify the editable PPTX separately. Skip raster reconstruction when an editable master exists.
 - Draw method and measured-data panels separately, then assemble them. Check inputs, outputs, arrows, legends and provenance. Retain matched sources, vectors, high-resolution PNG and editable PPTX for method figures.
 - Reuse a specified palette throughout. Otherwise use a consistent, journal-appropriate, color-vision-friendly palette.
 

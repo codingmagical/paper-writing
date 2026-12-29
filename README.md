@@ -30,10 +30,11 @@ For a manual install, copy the entire `en/paper-writing/` or `zh-CN/paper-writin
 
 | Task | What to supply | What to expect |
 | --- | --- | --- |
+| Draft a paper from results | Actual settings, outputs, figures, references and journal requirements | Draft and check each section against the sources, then deliver one manuscript in publication order. |
 | Revise Methods | Latest manual edits, equations and overview | Inputs, outputs and mechanisms agree. Sample counts and run-specific parameters stay in the case study. |
 | Polish a full paper | Venue template, manuscript, figure sources and references | Author edits preserved, with checks on prose, equations, figures, citations and rendered pages |
 | Reply to reviewers | Original comments, revised manuscript and existing controls | Point-by-point evidence and locations, separating changes made from planned work |
-| Redraw a figure | The question the figure answers, data or editable source | A workflow selected for the figure, with size and editability checks |
+| Redraw a figure | The question the figure answers, data or editable source | Use `paperdraw` for methods and the appropriate plotting tool for data. Check size and editability. |
 
 ## Companion skills
 
@@ -42,8 +43,7 @@ For a manual install, copy the entire `en/paper-writing/` or `zh-CN/paper-writin
 | Contribution and evidence | `anti-defensive-writing` with optional `anti-defensive-writing-en` |
 | Chinese prose | `humanizer-zh` → `lieflat-less-ai-tone` |
 | English prose | `humanizer` → `humanize` with `research-paper` for articles |
-| Alternative compositions for a concept overview | `paperdraw` |
-| Technical structure and native editable diagrams | `paper-method-diagram` |
+| Method overviews, architectures, workflows and detailed mechanisms | `paperdraw` for drawing, refinement and proofreading |
 | Raster reconstruction and data plots | `img2pptx` for reconstruction, `sci-figure` or `ssci-plots` for plots |
 
 Install companion skills separately as needed. Confirm permission before sharing materials with an external drawing service. Image generation, Office, MathType and diagnostic scripts require suitable runtimes. Missing checks should be disclosed. Language diagnostics locate possible editing issues and cannot establish authorship or promise detector scores.
