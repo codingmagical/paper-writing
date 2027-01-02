@@ -29,7 +29,12 @@ Narrow the topic to a testable question. Connect the design to the question, the
 
 The speculative decoding abstract in *如何写论文-Abstract* (pp. 2–3) identifies the shared-vocabulary constraint, explains how the authors remove it, and reports a speedup of *up to 2.8×* over standard autoregressive decoding. Preserve the upper bound. Likewise, a maximum reduction at one station cannot support a claim about the network mean.
 
-When drafting or checking a section, consult the relevant [annotated abstract, comparison table or section example](references/handbook-examples.md). Rebuild each sentence from the manuscript and verified records.
+When drafting, restructuring or reviewing an argument, read the relevant [section example](references/handbook-examples.md). For the two tasks below, also open one matching original image with an image viewer before writing. Reading a Markdown link alone does not show the annotations.
+
+- For a full abstract or its structure, use [training and inference](references/examples/abstract-p02.png) for a mechanism, [heterogeneous vocabularies](references/examples/abstract-p03.png) for a relaxed constraint, or [equation discovery](references/examples/abstract-p04.png) for a benchmark or dataset. Trace the connection between problem, design and result.
+- When designing or checking a related-work table, inspect the headings of the [attribute matrix](references/examples/related-p04-1.png) or the [positioning figure with table](references/examples/related-p04-2.png). Choose comparison dimensions for the present study.
+
+Skip these images for grammar-only edits, sentence translations or reviewer replies. If an image cannot be viewed, use the text and note the limitation. Use the manuscript and verified records for every factual claim.
 
 For revisions, consult the [worked reviewer replies](references/reply-examples.md). Page 3 of *如何回复审稿人* gives the opening “We thank the reviewer for pointing out this issue.” For a unit error, distinguish a mislabeled axis from a calculation error. Only after checking the inputs and calculations and correcting the figure could you write “We have corrected the axis label in Fig. 3. The underlying values were already in kPa.”
 

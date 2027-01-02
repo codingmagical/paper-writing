@@ -29,7 +29,12 @@ description: "基于已有证据撰写、修订、翻译、润色与排版中英
 
 《如何写论文-Abstract》第 2–3 页先交代推测解码要求两个模型共用词表，再说明如何解除这个限制，最后写相对标准自回归解码的加速幅度。原文的 *up to 2.8×* 应写成“最高加速至 2.8 倍”，不能写成“平均加速至 2.8 倍”。同理，单个站点的最大降幅不能代替全网平均降幅。
 
-起草或检查对应章节时，按需查[三篇标注摘要、两张对照表与各节写法](references/handbook-examples.md)。用原稿和真实记录重写例句。
+起草、重组或审查章节论证时，先读[三篇标注摘要、两张对照表与各节写法](references/handbook-examples.md)中的对应部分。以下两类任务还要用看图工具打开一张最相关的原图，核对标注或表头后再写。读到 Markdown 图片链接不等于看过图片。
+
+- 写完整摘要或调整其论证结构时，按贡献选图。解释机制看[训练与推理](references/examples/abstract-p02.png)，解除方法限制看[异构词表](references/examples/abstract-p03.png)，评测或数据集看[方程发现基准](references/examples/abstract-p04.png)。借鉴问题、设计与结果之间的对应关系。
+- 设计或检查相关工作对照表时，比较共同属性看[维度矩阵](references/examples/related-p04-1.png)，结合概念定位和属性表看[图表组合](references/examples/related-p04-2.png)。用当前研究的问题决定列名和比较范围。
+
+只校正拼写语法、翻译一句话或拟审稿答复时跳过这些图片。图片不可读时依据文字示例继续，说明限制。示例只指导表达，所有事实和数字来自目标稿件及其证据。
 
 返修时查[逐条回复示例](references/reply-examples.md)。《如何回复审稿人》第 3 页有一句 “We thank the reviewer for pointing out this issue.” 若审稿人指出单位错误，接下来要说清是图轴标错还是计算也错了。只有核实原始值和计算且已修改图轴后，才能写 “We have corrected the axis label in Fig. 3. The underlying values were already in kPa.”
 
