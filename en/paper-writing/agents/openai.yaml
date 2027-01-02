@@ -1,5 +1,5 @@
 interface:
-  display_name: "Academic Paper Writing and Revision"
+  display_name: "paper-writing"
   short_description: "Write, revise and illustrate papers from existing evidence"
   default_prompt: "Use $paper-writing to revise the requested parts of my manuscript, preserving my meaning and checking each claim against the evidence."
 policy:

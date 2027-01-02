@@ -1,5 +1,5 @@
 interface:
-  display_name: "学术论文写作与修订"
+  display_name: "paper-writing"
   short_description: "基于已有证据撰写、润色或翻译中英文论文，处理返修、排版与配图"
   default_prompt: "请用 $paper-writing 按我指定的范围处理稿件，保留作者原意并核对关键论断与证据。"
 policy:

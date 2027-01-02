@@ -25,6 +25,14 @@ Narrow the topic to a testable question. Connect the design to the question, the
 - For individual sections, related work or citation checks, use the relevant part of [Argument and citations](references/argument.md). Preserve the authors' decisions on scope and authorship.
 - For revisions, response letters and limited rebuttals, read [Point-by-point responses](references/reviewer-response.md). A reply-only request does not authorize manuscript changes or commitments to new experiments.
 
+## Calibrate claims with worked examples
+
+The speculative decoding abstract in *如何写论文-Abstract* (pp. 2–3) identifies the shared-vocabulary constraint, explains how the authors remove it, and reports a speedup of *up to 2.8×* over standard autoregressive decoding. Preserve the upper bound. Likewise, a maximum reduction at one station cannot support a claim about the network mean.
+
+When drafting or checking a section, consult the relevant [annotated abstract, comparison table or section example](references/handbook-examples.md). Rebuild each sentence from the manuscript and verified records.
+
+For revisions, consult the [worked reviewer replies](references/reply-examples.md). Page 3 of *如何回复审稿人* gives the opening “We thank the reviewer for pointing out this issue.” For a unit error, distinguish a mislabeled axis from a calculation error. Only after checking the inputs and calculations and correcting the figure could you write “We have corrected the axis label in Fig. 3. The underlying values were already in kPa.”
+
 ## Draft a complete research article from experimental results
 
 Even with complete results, **write and verify one section at a time**. Deliver the complete manuscript together. Continue without asking for approval after each section unless the author requested staged review. Keep local edits, review-only work, translation and formatting within their original scope.
