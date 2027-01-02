@@ -6,7 +6,11 @@
 | Natural academic prose | [Guide](de-ai-writing.md) | Original academic adaptation dated 2026-12-09 of Addy Osmani’s [Good writing, with or without an agent](https://x.com/addyosmani/status/2130198795678015606), 2026-12-08. |
 | Manuscript revision | [Workflow](manuscript-polishing-workflow.md) | Generalized on 2026-12-09 from author instructions in polishing.txt and writing.txt. |
 | Research figures | [Guidelines](figure-plotting-guidelines.md) | Seven data-plot checks and diagram archiving, adapted on 2026-12-09 from painting_prompt.txt and polishing.txt. |
-| Language diagnostics | [Routing](style-audit-routing.md) | Original coordination notes, 2026-12-17. Uses installed humanizer, humanizer-zh, [Lieflat](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) (CC BY-NC 4.0) and [humanize](https://github.com/DaganGera/humanize) (MIT). Respect the licenses of the components used. |
+| Editing scope | [Meaning checks](style-audit-routing.md) | Local guidance for academic editing and explicit specialist requests, 2027-01-02. |
+
+## Research handbook
+
+[Argument and citations](argument.md) and [Peer review](reviewer-response.md) synthesize the supplied research overview and eight guides covering paper structure, abstract, introduction, related work, methods, experiments, references and replies. Consult the [proceedings record](https://proceedings.neurips.cc/paper_files/paper/2021) for volume metadata and the [review topic index](https://github.com/MLNLP-World/Paper-Rebuttal-Tips) for common objections. Use journal rules and actual manuscript evidence.
 
 ## Energy and AI sources
 

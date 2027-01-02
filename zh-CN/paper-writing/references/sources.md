@@ -6,7 +6,11 @@
 | 学术写作去 AI 味指南 | `de-ai-writing.md` | Addy Osmani，*Good writing, with or without an agent*（X Article，2026-12-08，`https://x.com/addyosmani/status/2130198795678015606`） | 2026-12-09 | 原创提炼与学术体裁适配，非原文搬运 |
 | SCI 全稿润色与排版工作流 | `manuscript-polishing-workflow.md` | 用户自定义写作与润色提示词（`polishing.txt` / `writing.txt`） | 2026-12-09 | 提炼泛化为可复用的全稿修改、分章节结构与排版核查流程 |
 | 论文方法图与算例绘图规范 | `figure-plotting-guidelines.md` | 用户自定义绘图提示词与润色图表要求（`painting_prompt.txt` / `polishing.txt`） | 2026-12-09 | 提炼泛化为通用科研数据图七项硬性标准与方法图归档规范 |
-| 定量检测与自然润色协同规范 | `style-audit-routing.md` | 用户已安装的 `lieflat-less-ai-tone`（https://github.com/larashero3-dotcom/lieflat-less-ai-tone）、`humanize`（https://github.com/DaganGera/humanize）、`humanizer` 与 `humanizer-zh` | 2026-12-17 | 原创协同与路由说明，调用已安装技能；Lieflat 为 CC BY-NC 4.0，DaganGera/humanize 为 MIT，引用或使用相应组件遵循它们各自的许可 |
+| 语言与原意核对 | [按委托选择](style-audit-routing.md) | 用户的科研写作要求 | 2027-01-02 | 原意核查与专项请求分流 |
+
+## 科研入门手册
+
+[分节论证](argument.md)与[返修指南](reviewer-response.md)提炼自《如何做科研？》和“如何写论文”中的总论、摘要、引言、相关工作、方法、实验、参考文献与回复审稿人八篇资料。参考[论文集原始记录](https://proceedings.neurips.cc/paper_files/paper/2021)核对卷名与卷号，并从[审稿回复问题分类](https://github.com/MLNLP-World/Paper-Rebuttal-Tips)提取可迁移的质疑类型。期刊要求与稿件证据决定如何处理具体问题。
 
 ## 能源与人工智能研究参考
 

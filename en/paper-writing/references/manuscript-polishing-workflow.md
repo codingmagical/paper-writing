@@ -20,7 +20,7 @@ For successive edits, update the latest file in place after saving the previous 
 
 Identify the designated current draft, figures, supporting files and manual edits. Give the current draft precedence over output from an older script. Inspect template page settings and styles before working on a copy. Clear sample titles, authors, body and headers. Preserve styles in content-only work and preserve wording and data in layout-only work.
 
-1. Back up every original before editing, including DOCX, TeX and Markdown. Use a backup folder or a version suffix as appropriate. Never overwrite an unprotected original.
+1. Back up every original before editing, including DOCX, TeX and Markdown. Use the “历史版本” directory. Never overwrite an unprotected original.
 2. Preserve substantive technical material, experimental data and elements of the argument. Do not introduce invented or unrequested cases. Refine language, paragraph logic, heading hierarchy and placement.
 3. Apply the specified journal or example template to all heading styles, fonts, sizes, spacing, indentation, captions, equations and references.
 
@@ -32,7 +32,7 @@ Name the task, method and distinguishing feature in the target journal's style. 
 
 ### Abstract
 
-Present seven elements in order, combining them into natural sentences.
+Check the seven elements below, combining them to fit the journal.
 
 1. Establish the application and problem.
 2. Identify current practice and its concrete shortcoming.
@@ -53,9 +53,13 @@ Follow the abstract's logic in four parts.
 1. Establish the wider context and importance.
 2. Explain existing approaches and achievements.
 3. Explain each gap and its consequences. If many remain, focus on two or three the paper can test.
-4. Introduce the design responding to the gaps and end with **three contributions** in separate items. Each should identify a verifiable mechanism or empirical contribution and its use. Leave case details to experiments.
+4. Introduce the design responding to the gaps and end with the principal contributions (often three, as supported) in separate items. Each should identify a verifiable mechanism or empirical contribution and its use. Leave case details to experiments.
 
 Without a separate Related Work section, expand the middle parts into several paragraphs if needed.
+
+### Related work and references
+
+Use [Argument and citations](argument.md) to group approaches, establish differences and verify versions. Integrate this material into the introduction if appropriate.
 
 ### Methods
 
@@ -86,7 +90,7 @@ Open with the specific problem, proposed method and objective achieved. List ins
 Apply user requirements, the template and current manuscript conventions before defaults. Local edits do not trigger full reformatting.
 
 - Use restrained academic prose. Favor passive or inanimate-subject descriptions of procedures, methods and observations where useful. Keep the actor or mechanism clear when attributing an effect.
-- Follow [the editing sequence](style-audit-routing.md). In Chinese use `humanizer-zh` then `lieflat-less-ai-tone`. In English use `humanizer` then `humanize`. Check the contribution against evidence with `anti-defensive-writing` in both languages. Combine diagnosis and local repair. Review short or unmatched genres qualitatively. Use [natural academic prose](de-ai-writing.md) and [non-defensive writing](anti-defensive-writing.md) or `anti-defensive-writing-en`. Change structure only when necessary and authorized.
+- Follow [Editing scope and meaning checks](style-audit-routing.md). Check evidence with `anti-defensive-writing`. Use [natural academic prose](de-ai-writing.md) and [non-defensive writing](anti-defensive-writing.md) as needed. Change structure only when necessary and authorized.
 - Merge excessive second-level headings or demote details to third-level headings or `(1) (2)` items.
 - Use MathType in Word or the editor required by the template. Center equations, align numbers at the right with a borderless table and reconcile in-text references. Check inline variables, subscripts, superscripts, appendices and nomenclature. Italicize variables and set units and standard function names upright. Test editability and inspect exports for missing, displaced or clipped objects.
 - Match caption placement, numbering and type to the template. By default center bold titles and keep them to one line where possible. Move conditions and abbreviation definitions to notes. Use three-rule tables with text usually one size below body text. Apply and explain highlighting consistently. Distinguish the proposed method from the best value.
@@ -94,7 +98,7 @@ Apply user requirements, the template and current manuscript conventions before 
 
 ## 4. Final checks and packaging
 
-Retest edited text on comparable terms where appropriate. Verify real problems and reasons for retained flags. Preserve claims, qualifiers, numbers, references, equations and paragraph logic. Stop when the writing is sound even if some measures remain atypical. See [diagnostic procedures](style-audit-routing.md).
+Compare the final text with the source for claims, qualifiers, numbers, references, equations and paragraph logic.
 
 - Verify the object, conditions and conclusion in the original full paper before checking metadata with the journal, publisher or DOI registry. Prefer formal publication when available. Check English titles of Chinese papers against the journal. Use internal records for traceability and retrievable public sources for academic claims. State when only metadata was checked. Keep a restricted citation set intact and list mismatches separately.
 - Trace abstract, main text, tables, figures and conclusions to original records or summaries using consistent definitions and rounding. Propagate changes in names, numbers or data through authorized language versions, appendices, supplements, Highlights, figure sources and final packages. Keep checks separate.
@@ -116,5 +120,7 @@ Organize advances by question or mechanism. Compare conditions, evidence and obs
 Link each chapter to a preceding question and its own task. Use an overview for complex chapters. Separate principle, design and analysis. End with findings and their use in the next chapter. Check variables, data definitions and assumptions across chapters. Synthesize the conclusions supported jointly.
 
 ### Revisions and responses
+
+Use [Point-by-point responses](reviewer-response.md) to split compound comments and verify the status of each change.
 
 Write the revised science for peers. Thank editors and reviewers, summarize changes, then address original numbered comments with brief acknowledgments, evidence, actual changes and final locations. Point directly to existing coverage and explain partial acceptance or disagreement. Follow marking instructions for tracked and clean copies and the reply. After layout, verify pages, lines, figures, equations and promised attachments. Keep planned work distinct from completed work.

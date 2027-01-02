@@ -41,17 +41,16 @@ For a manual install, copy the entire `en/paper-writing/` or `zh-CN/paper-writin
 | Use | Skills |
 | --- | --- |
 | Contribution and evidence | `anti-defensive-writing` with optional `anti-defensive-writing-en` |
-| Chinese prose | `humanizer-zh` → `lieflat-less-ai-tone` |
-| English prose | `humanizer` → `humanize` with `research-paper` for articles |
+| Explicit request to remove machine-like academic wording | `paper-de-ai` and its MCP diagnostic on the original. Ordinary editing uses context. |
 | Method overviews, architectures, workflows and detailed mechanisms | `paperdraw` for drawing, refinement and proofreading |
-| Raster reconstruction and data plots | `img2pptx` for reconstruction, `sci-figure` or `ssci-plots` for plots |
+| Raster reconstruction and data plots | `img2pptx` for reconstruction, `sci-figure` required for result plots, directly or via `sci-paper-draw` |
 
-Install companion skills separately as needed. Confirm permission before sharing materials with an external drawing service. Image generation, Office, MathType and diagnostic scripts require suitable runtimes. Missing checks should be disclosed. Language diagnostics locate possible editing issues and cannot establish authorship or promise detector scores.
+Install companion skills separately as needed. Confirm permission before sharing materials with an external drawing service. Image generation, Office, MathType and specialist diagnostics require suitable runtimes. Missing checks should be disclosed. Language diagnostics locate possible editing issues and cannot establish authorship or promise detector scores.
 
 Use [sci-experiments](https://github.com/codingmagical/sci-experiments) to add controls, change splits, train models or run simulations. Existing results can go straight into writing.
 
 ## Further reading
 
-[Full manuscript workflow](en/paper-writing/references/manuscript-polishing-workflow.md) · [Energy and AI papers](en/paper-writing/references/energy-ai-manuscript.md) · [Figures](en/paper-writing/references/figure-plotting-guidelines.md) · [Language diagnostics](en/paper-writing/references/style-audit-routing.md) · [Sources](en/paper-writing/references/sources.md)
+[Full manuscript workflow](en/paper-writing/references/manuscript-polishing-workflow.md) · [Energy and AI papers](en/paper-writing/references/energy-ai-manuscript.md) · [Figures](en/paper-writing/references/figure-plotting-guidelines.md) · [Argument and citations](en/paper-writing/references/argument.md) · [Reviewer responses](en/paper-writing/references/reviewer-response.md) · [Meaning checks](en/paper-writing/references/style-audit-routing.md) · [Sources](en/paper-writing/references/sources.md)
 
 The bundled [Anti-Defensive Writing](en/paper-writing/references/anti-defensive-writing.md) retains its [original license](en/paper-writing/references/anti-defensive-writing-LICENSE.txt).

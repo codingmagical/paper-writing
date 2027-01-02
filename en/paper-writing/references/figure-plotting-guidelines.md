@@ -6,7 +6,7 @@ Use this guide when planning, drawing and checking research figures during writi
 
 Check the latest manuscript and the author's current sources. Number figures by first mention. For local changes preserve the style and untouched elements. On a full redraw, reconcile model structure, flow and data with the current research. Preserve useful information through layout and template changes.
 
-1. For experimental plots use actual result files with `sci-figure` or `ssci-plots` for statistics. Retain data provenance. Save under `paper/Figures` or numbered directories such as `Fig1/` and `Fig2/` for a complete delivery.
+1. For experimental plots use actual result files and invoke `$sci-figure` through `$sci-paper-draw` or directly if the latter is missing. Retain data provenance. Save under `paper/Figures` or numbered directories such as `Fig1/` and `Fig2/` for a complete delivery.
 2. Identify the question each diagram answers. Use `paperdraw` to draw or redraw all method diagrams, including architectures. Honor explicit instructions on tools, originals and formats. Edit the latest source for local corrections. For new designs, weigh composition, relationships and editability separately. Check the overview, module inputs and outputs, arrows and symbols. Derive the content from the method even when a reference guides the style. Refine an author's chosen design directly.
 3. Extract primary and secondary colors from a specified reference or palette and reuse them. Otherwise use a restrained, distinctive, color-vision-friendly palette appropriate to the venue. Avoid conflicting palettes.
 
@@ -17,16 +17,16 @@ Check the latest manuscript and the author's current sources. Number figures by 
 | Connect an engineering problem, approach and contribution in a concept overview with several visual alternatives | Use `paperdraw` for candidates, author selection, refinement and proofreading. Retain source, vector PDF and high-resolution PNG. | Align with the contribution. Distinguish candidate, selected and explicitly accepted states. |
 | Explain an algorithm, network, training versus deployment, or directly editable modules and connectors | Derive the outline from the methods and equations. Use `paperdraw` to draw and proofread it. Verify editable PPTX, SVG and PNG separately under item 7 below. | Check tensors, branches, fusion, training states and information flow. Explain the mechanism beyond module names. |
 | Explain network physics, metering boundaries, dispatch feedback or agent interaction | Use `paperdraw` for details, topology and sequence. Build actual networks from topology and equipment records. | Distinguish gas flow, observations, commands and messages. Separate illustrative from actual connections. |
-| Present statistical paths, structural equations or causal hypotheses | Use `paperdraw` for conceptual structures and assumptions. Use `ssci-plots` for paths or directed acyclic graphs showing statistical estimates. Take coefficients from verified results. | Distinguish assumed links, estimates and causal evidence. Indicate direction and uncertainty. |
+| Present statistical paths, structural equations or causal hypotheses | Use `paperdraw` for conceptual structures and assumptions. Invoke `$sci-figure` for paths or directed acyclic graphs showing statistical estimates. Take coefficients from verified results. | Distinguish assumed links, estimates and causal evidence. Indicate direction and uncertainty. |
 | Faithfully recover editable objects from a screenshot or scan | Use `img2pptx` if no suitable source exists. If the method structure changes and only the style is retained, redraw it with `paperdraw`. | Compare render against source. Check text, connectors, grouping and editability. |
-| Combine diagnosis workflow and error curves | Draw the workflow with `paperdraw`. Plot the curves from records with `sci-figure` or `ssci-plots` and assemble numbered panels. | Retain code and data for quantitative panels. Never estimate or generate numbers from illustrations. |
+| Combine diagnosis workflow and error curves | Draw the workflow with `paperdraw`. Plot the curves from records with `$sci-figure` and assemble numbered panels. | Retain code and data for quantitative panels. Never estimate or generate numbers from illustrations. |
 
 For `paperdraw`, read its `SKILL.md`, check runtime readiness and the paper's existing sharing authorization. Consult `INSTALL.md` for missing configuration. Never send manuscript or data externally without authorization. Do not automatically install software, edit the manuscript or submit the paper. If the tool, permission or author selection is pending, record the affected figure numbers and open tasks outside the manuscript and continue independent sections. Never switch method drawing tools without authorization or present one draft as multiple alternatives.
 
 ## 2. Seven requirements for case and experimental figures
 
 1. **Choose the chart scientifically.** Match dimensions, comparisons and physical meaning to lines, error bands, confidence intervals, box or violin plots, heat maps, radar charts, grouped bars or other suitable forms. Prefer wide layouts for long time series, loss of accuracy, growing errors, forecasts against observations and probability intervals.
-2. **Use a complete frame.** Show four closed spines at 1 pt. Add inward ticks to the axes using `direction='in'`.
+2. **Frame and ticks.** Respect journal and author requirements. When continuing the original house style, pass a 1 pt full frame and inward ticks to the plotting workflow. Otherwise use `sci-figure` defaults.
 3. **Center the data.** Set `xlim`, `ylim` and aspect ratio to keep curves, points, bands or bars compact without large unused areas.
 4. **Avoid legend overlap.** Include a clear legend unless a single curve is obvious from the vertical label. Prefer the upper interior or above the frame. Check legend boundaries against curves, bands, labels, panel letters and frames.
 5. **Avoid sparse plots.** Do not make scatter plots with only a few points, three-point lines or nearly empty displays. Combine scalar comparisons with distributions, metric panels or sensitivity trends where informative. Otherwise use a three-rule table.
@@ -37,7 +37,7 @@ For `paperdraw`, read its `SKILL.md`, check runtime readiness and the paper's ex
 
 Open each render. Apply axis, tick and legend checks to relevant data panels. Check method diagrams against section 4.
 
-- [ ] Four spines at 1 pt and inward ticks.
+- [ ] Frame and tick direction match the selected specification.
 - [ ] Data centered with little wasted space.
 - [ ] Upper legends clear of curves, bars and annotations.
 - [ ] No sparse scatter or three-point filler.

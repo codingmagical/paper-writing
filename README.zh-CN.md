@@ -40,17 +40,16 @@ $skill-installer 请从 https://github.com/codingmagical/paper-writing/tree/main
 | 场景 | 技能 |
 | --- | --- |
 | 贡献与证据 | `anti-defensive-writing`，英文可辅以 `anti-defensive-writing-en` |
-| 中文润色 | `humanizer-zh` → `lieflat-less-ai-tone` |
-| 英文润色 | `humanizer` → `humanize`，研究论文用 `research-paper` |
+| 明确要求论文去 AI 味 | `paper-de-ai` 与同名 MCP 诊断原文。普通润色按上下文核对 |
 | 方法总览、技术架构、流程与局部机制图 | `paperdraw` 负责方法图的绘制、精修与校对 |
-| 位图还原与数据图 | `img2pptx` 用于还原，`sci-figure` 或 `ssci-plots` 用于绘制数据图 |
+| 位图还原与数据图 | `img2pptx` 用于还原，结果图通过 `sci-paper-draw` 或直接调用 `sci-figure` |
 
-技能按需另装。使用外部绘图服务前先确认材料共享授权。图像生成、Office、MathType 和诊断脚本需要相应的运行环境。缺少工具时说明未完成的检查。语言诊断用于定位表达问题，不能判定作者身份或保证检测分数。
+技能按需另装。使用外部绘图服务前先确认材料共享授权。图像生成、Office、MathType 和专项诊断需要相应的运行环境。缺少工具时说明未完成的检查。语言诊断用于定位表达问题，不能判定作者身份或保证检测分数。
 
 新增对照、改变划分、训练或运行仿真请使用 [sci-experiments](https://github.com/codingmagical/sci-experiments)。已有结果可直接用于写作。
 
 ## 深入阅读
 
-[全稿工作流](zh-CN/paper-writing/references/manuscript-polishing-workflow.md) · [能源与 AI 论文](zh-CN/paper-writing/references/energy-ai-manuscript.md) · [绘图指南](zh-CN/paper-writing/references/figure-plotting-guidelines.md) · [语言诊断](zh-CN/paper-writing/references/style-audit-routing.md) · [来源说明](zh-CN/paper-writing/references/sources.md)
+[全稿工作流](zh-CN/paper-writing/references/manuscript-polishing-workflow.md) · [能源与 AI 论文](zh-CN/paper-writing/references/energy-ai-manuscript.md) · [绘图指南](zh-CN/paper-writing/references/figure-plotting-guidelines.md) · [分节论证与引文核查](zh-CN/paper-writing/references/argument.md) · [逐点回复审稿人](zh-CN/paper-writing/references/reviewer-response.md) · [原意核对](zh-CN/paper-writing/references/style-audit-routing.md) · [来源说明](zh-CN/paper-writing/references/sources.md)
 
 随附的 [Anti-Defensive Writing](zh-CN/paper-writing/references/anti-defensive-writing.md) 保留其[原始许可](zh-CN/paper-writing/references/anti-defensive-writing-LICENSE.txt)。
